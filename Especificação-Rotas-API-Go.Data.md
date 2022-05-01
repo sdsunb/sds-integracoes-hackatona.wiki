@@ -318,8 +318,8 @@ Exemplo de resposta:
 `{ "platform": "windows-x86", "version": "2.35.0", "build": "2008241320", "arch": "x64", "tokenTTL": 11800, "skipOldPasswordForUserModify": true, "captcha": { "login": false, "forgotPassword": false, "resetPasswordQuestions": false } }`
 
 ## Conclusão 
-Conclui-se que por meio destas rotas de API que foram apresentadas nesse documento, é totalmente possivel o desenvolvimento ....
+Conclui-se que por meio destas rotas de API que foram apresentadas nesse documento é totalmente possivel extrair/incluir dados no Go.data por meio dos End-points. Dessa forma, utilizando bibliotecas voltadas para conexões de API's é possivel desenvolver integrações com o Go.Data. 
 
 ## Referências
 * Go.Data User Guide. Geneva: World Health Organization; 2020. Licence: CC BY-NC-SA 3.0 IGO. (Disponível na comunidade oficial do Go.Data)  
-* LoopBack API Explorer, Go.Data API Explorer. Disponível em https://inclusaodigital.unb.br/explorer. Acesso em: 23/11/2020.
+* LoopBack API Explorer, Go.Data API Explorer. Disponível em https://inclusaodigital.unb.br/explorer. Acesso em: 25/02/2022.
