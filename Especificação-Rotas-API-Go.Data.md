@@ -307,7 +307,7 @@ Exemplo de preenchimento do objeto:
 `"questionnaireAnswers": { "raca_cor": [ { "value": "1" } ], "profissional_da_saude": [ { "value": "1" } ], "e_mail": [ { "value": "teste@email.com" } ], "se_foi_ao_hospital": [ { "value": "1" } ], "se_saiu_de_casa_nos_ultimos_14_dias": [ { "value": "1" } ], "se_teve_contato_com_alguem_com_os_mesmos_sintomas": [ { "value": "Não" } ], "sintomas": [ { "value": [ "16", "5", "3", "7", ] } ] },`
 
 
-## 4.11. Version
+## 4.7. Version
 > * Descrição: rota de busca da versão e dados do sistema
 > * Rota: /system-settings/version
 > * Tipo: GET
